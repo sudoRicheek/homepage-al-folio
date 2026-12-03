@@ -789,6 +789,27 @@ footer.sticky-bottom {
         font-weight: bolder;
       }
 
+      .scirobotics-logo {
+        font-family: "Times New Roman", Times, Tinos, "Liberation Serif", serif;
+        font-size: 1.75rem;
+        line-height: 1;
+        margin: 10px 0;
+
+        a:hover {
+          text-decoration: none;
+        }
+
+        .journal-science {
+          color: #c72326;
+          letter-spacing: -0.04em;
+        }
+
+        .journal-robotics {
+          color: #000;
+          letter-spacing: -0.01em;
+        }
+      }
+
       .author {
         a {
           border-bottom: 1px dashed var(--global-theme-color);

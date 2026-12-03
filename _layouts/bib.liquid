@@ -192,8 +192,18 @@
     </div>
     {% endif %}
 
+    <!-- Science Robotics journal logo, linked to the published paper -->
+    {% if entry.journal == 'Science Robotics' and entry.paper %}
+    <div class="scirobotics-logo">
+      <a href="{{ entry.paper }}"><span class="journal-science">Science</span><span class="journal-robotics">Robotics</span></a>
+    </div>
+    {% endif %}
+
     <!-- Links/Buttons -->
     <div class="links">
+      {% if entry.paper %}
+        <a href="{{ entry.paper }}" class="btn btn-sm z-depth-0" role="button">Paper</a>
+      {% endif %}
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
       {% endif %}
